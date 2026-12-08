@@ -52,9 +52,8 @@ I enjoy experimenting with technology, solving problems, and turning ideas into 
 |---|---|---|
 | **Rise** | Habit tracking application designed to build consistency and productivity. | Web Development |
 | **Spam Email Classifier** | NLP-based spam detection using TF-IDF and Logistic Regression. | Python, Scikit-learn |
-| **Smartphone Price Predictor** | ML-based smartphone price prediction and recommendation system. | Python, Pandas, Scikit-learn |
-| **Forge** | Modern web experience focused on clean UI/UX. | HTML, CSS, JavaScript |
-| **DuoDebate** | AI-powered debate platform with an interactive chatbot. | AI, Web Development |
+| **Forge** | Modern web experience integrated with a ML based smartphone price predictor. | HTML, CSS, JavaScript, Python, Pandas, Scikit-learn|
+| **DuoDebate** | AI-powered debate platform with an interactive chatbot, used groq API | AI, Web Development |
 
 ---
 
@@ -72,15 +71,6 @@ I enjoy experimenting with technology, solving problems, and turning ideas into 
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=IshaanSingla404&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" />
-
-</div>
-
----
 
 ## 🐍 Contribution Graph
 
